@@ -1,0 +1,27 @@
+{
+  "name": "testssl-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for testssl.sh SSL/TLS security testing via SSH to Kali",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "test": "node dist/index.js"
+  },
+  "keywords": ["mcp", "testssl", "ssl", "tls", "security", "scanning"],
+  "author": "Tim Schwarz",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/schwarztim/sec-testssl-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  }
+}
